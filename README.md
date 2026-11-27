@@ -1,6 +1,6 @@
 # Hi, I'm Hemanth 👋
 
-**Data Engineer | ETL/ELT, Analytics & BI | Hamburg, Germany**
+**Data Engineer | ETL/ELT, Analytics & BI | Germany**
 
 I turn raw data into reliable pipelines, forecasts and dashboards that teams actually use.
 5+ years across telecom, banking and aviation, from data engineering through to analytics and GenAI tooling.
